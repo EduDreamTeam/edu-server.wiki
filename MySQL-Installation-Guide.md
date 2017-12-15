@@ -2,7 +2,7 @@
 
 `sudo apt-get install mysql-server`
 
-`sudo apt-get install python-mysqldb`
+`sudo apt-get install python-mysqldb` (if it doesn't work try `sudo pip install mysql-python`)
 
 ### Windows:
 1. download and install MySQL Installer from dev.mysql.com.
