@@ -1,0 +1,1 @@
+![](https://github.com/EduDreamTeam/edu-server/blob/master/doc/db_schema.png)
